@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run with testcase1.json",
+            "request": "launch",
+            "mainClass": "PolynomialSolver",
+            "args": "testcase1.json"
+        },
+        {
+            "type": "java",
+            "name": "Run with testcase2.json",
+            "request": "launch",
+            "mainClass": "PolynomialSolver",
+            "args": "testcase2.json"
+        }
+    ]
+}
